@@ -1,2 +1,2 @@
-#! /bin/sh
+#!/sw/bash/bin/bash
 "$1" -k --tap
